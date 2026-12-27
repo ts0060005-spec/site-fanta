@@ -1,6 +1,6 @@
 @font-face {
-    font-family: product sans;
-    src:url(fonts/Product\ Sans\ Bold.ttf)
+  font-family: 'Product Sans';
+  src: url('./Fonts/Product Sans Bold.ttf') format('truetype');
 }
 
 * {
@@ -44,8 +44,7 @@ position: fixed;
 .nav-conteiner a {
     color: white;
     text-decoration: none;
-    font-size: 70px;
-
+    font-size: 1.2rem;   
 }
 
 .nav-menu{
