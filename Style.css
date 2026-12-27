@@ -1,0 +1,239 @@
+@font-face {
+    font-family: product sans;
+    src:url(fonts/Product\ Sans\ Bold.ttf)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: Product Sans;
+}
+
+html{
+    height: 100%;
+    width: 100%
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+boby::-webkit-scrollbar {
+    display: none;
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    background: orangered;
+}
+.nav-conteiner {
+position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    z-index: 99;
+    /*background: blueviolet;*/
+}
+
+.nav-conteiner a {
+    color: white;
+    text-decoration: none;
+    font-size: 70px;
+
+}
+
+.nav-menu{
+    display: flex;
+    gap: 60px;
+}
+
+.nav-conteiner img {
+    width: 25px;
+    height  : 25px;
+    object-fit: cover;
+    
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+     background: linear-gradient(150deg, yellow, red);
+}
+
+.hero h1 {
+    font-size: 25vw;
+    color: white;
+}
+
+#fanta {
+    position: absolute;
+    width: 35%;
+    z-index: 10;
+}
+
+#laranja-cortada {
+    position: absolute;
+    width: 15%;
+    top: 10%;
+    left: 32%;
+    z-index: 2;
+}
+
+#laranja {
+    position: absolute;
+    width: 15%;
+    z-index: 1;
+    top: 55%;
+    right: 30%;
+}
+
+#folha {
+    top: 10%;
+    left: 0%;
+    width: 18%;
+    transform: rotate(60deg);
+    position: absolute;
+
+}
+
+#folha2 {
+    position: absolute;
+    width: 12%;
+    top: 70%;
+    right: 0%;
+    left: 80%;
+    transform: rotate(-90deg);   
+}
+
+#folha3 {
+    position: absolute;
+    width: 20%;
+    top: 10%;
+    right: 0%;   
+}
+
+.hero img{
+    width: 50px;
+}
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #4d231c;
+}
+
+.left-side, .right-side {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+
+}
+
+.left-side svg {
+    margin-top: 50vh;
+    width: 50%;
+    transform: rotateX(50deg);
+}
+
+.right-side h2 {
+    color: #fff;
+    font-size: 5vw;
+    grid-column: 7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: static;
+    padding-left: 8vw;
+}
+
+.right-side p {
+    font-size: 1.5vw;
+    text-align: center;
+    max-width: 30ch;
+    padding-left: 12vw;
+    margin-top: -5vh;
+    color: #fff;
+}
+
+.three {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 5vh;
+    background: linear-gradient(-150deg, yellow, red);
+}
+.card {
+    position: relative;
+    display: flex;
+    background: white;
+    align-items: center;
+    width: 25vw;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    height: 70vh;
+    margin-top: 10vh;
+    border-radius: 20px;
+}
+
+.card h3 {
+    font-size: 3vw;
+    margin-top: 23vw;
+    color: black;
+    
+}
+
+.card button {
+    font-size: 2vh;
+    margin-top: 7px;
+    border-radius: 80px;
+    padding: 1vw 2vw;
+    background-color: rgb(255, 166, 0);
+    color: white;
+}
+
+#cocacola {
+    position:absolute;
+    width: 60%;
+    top: -15%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    z-index: 2;
+}
+
+#pepsi {
+    position:absolute;
+    width: 85%;
+    top: -15%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    z-index: 1;
+}
+
+.lemon {
+    position: absolute;
+    top: -30%;
+    left:50%;
+    width: 75%;
+    transform: translate(-50%, 0);
+    z-index: 1;
+}
+
+
+
+
